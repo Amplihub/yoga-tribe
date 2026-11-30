@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yoga Tribe · Christmas + New Year · 4-Week Mobility Reset</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<style>
+/* ============================================================
+   Yoga Tribe · Christmas + New Year · design tokens
+   Brand colours are unchanged from the Black Friday page.
+   Festive additions: coral ribbon (#FF7A50 / #E8603A) and gold sparkle (#E2B547).
+   Mobile first. Desktop layout from 960px.
+   ============================================================ */
+:root{
+  --ink:#0D2B33; --ink-deep:#071E24; --teal:#007C89; --mint:#7FF0E6;
+  --cream:#FFFBF5; --peach:#FDEBDC; --sand:#E3C6B0; --line:#F1D9C6;
+  --coral:#FF7A50; --coral-deep:#E8603A; --gold:#E2B547;
+  --aqua:#EDF8F7; --aqua-2:#C8ECEE;
+  --slate:#3F5D66; --text:#163640; --soft:#A8C6CB; --white:#FFFFFF;
+  --display:'Montserrat',Arial,sans-serif; --body:'Plus Jakarta Sans',Arial,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--cream);color:var(--text);font-family:var(--body);padding-bottom:84px}
+img,video{display:block;max-width:100%}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.d{font-family:var(--display);letter-spacing:-.025em}
+.d em,h1 em,h2 em{font-style:normal}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.sec{padding:72px 0}
+.h2{margin:0;font-family:var(--display);font-size:36px;line-height:1.02;font-weight:700;letter-spacing:-.025em;color:var(--ink)}
+.h2 em{color:var(--teal)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+.eyebrow img{width:14px;height:14px}
+.lead{margin:20px 0 0;font-size:17px;line-height:1.65}
+.sparkle{position:absolute;pointer-events:none}
+@media (prefers-reduced-motion:no-preference){
+  .twinkle{animation:twinkle 3.6s ease-in-out infinite}
+  .twinkle.late{animation-delay:1.4s}
+  @keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+}
+
+/* Placeholders still to confirm with Pramod: remove the highlight once filled in */
+.tbc{background:#FFF1B8;color:#5C4700;border:1px dashed #C9A227;border-radius:4px;padding:0 4px;font-weight:700;white-space:nowrap}
+.tbc-note{display:flex;gap:8px;align-items:flex-start;margin-top:18px;background:#FFF1B8;color:#5C4700;border:1px dashed #C9A227;border-radius:12px;padding:10px 14px;font-size:13px;line-height:1.5}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:58px;padding:0 32px;border-radius:999px;font-family:var(--body);font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}
+.btn svg{width:18px;height:18px}
+.btn-teal{background:var(--teal);color:var(--white)}
+.btn-teal:hover{color:var(--white);background:#006A75}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-ink:hover{color:var(--cream);background:var(--ink-deep)}
+.btn-coral{background:var(--coral);color:var(--ink)}
+.btn-coral:hover{color:var(--ink);background:#FF6A3A}
+
+/* ---------- 1. Top banner ---------- */
+.banner{background:var(--ink-deep);color:var(--cream);text-align:center;font-size:12px;line-height:1.6;padding:10px 16px}
+.banner b{color:var(--mint);letter-spacing:.1em;font-weight:800}
+.banner .chip{background:var(--coral);color:var(--ink);border-radius:999px;padding:2px 10px;font-weight:800;white-space:nowrap}
+.banner .dot{color:#7FA4AC;margin:0 6px}
+
+/* ---------- 2. Hero ---------- */
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 80% 60% at 70% 30%,var(--aqua-2) 0%,rgba(200,236,238,0) 70%),var(--aqua);color:var(--ink);padding:18px 0 56px}
+.hero-bg-arch{display:none;position:absolute;left:-300px;bottom:-260px;width:420px;height:560px;border:1px solid rgba(0,124,137,.16);border-radius:210px 210px 0 0;pointer-events:none}
+.hero-top{display:flex;justify-content:center;align-items:center}
+.hero-top .logo{height:44px;width:auto}
+.hero-top .rating{display:none}
+.hero-grid{display:flex;flex-direction:column;gap:28px;margin-top:20px}
+
+/* the wrapped-gift visual: designed at 480×660, scaled down on mobile */
+.visual-box{position:relative;width:320px;height:440px;margin:0 auto}
+.visual{position:absolute;left:0;top:0;width:480px;height:660px;transform:scale(.6667);transform-origin:0 0}
+.visual .outline{position:absolute;left:80px;top:56px;width:400px;height:560px;border:1.5px solid rgba(0,124,137,.35);border-radius:200px 200px 0 0}
+.visual .arch{position:absolute;left:54px;top:82px;width:400px;height:560px;border-radius:200px 200px 0 0;overflow:hidden;background:var(--aqua-2);box-shadow:0 0 0 1px rgba(13,43,51,.06),0 4px 12px rgba(13,43,51,.08),-12px 28px 56px -8px rgba(13,43,51,.24)}
+.visual .arch video,.visual .circle video{width:100%;height:100%;object-fit:cover}
+.visual .string{position:absolute;left:0;top:0;width:480px;height:660px;overflow:visible}
+.visual .bow{position:absolute;left:179px;top:33px;width:150px;height:auto;filter:drop-shadow(0 8px 10px rgba(13,43,51,.18))}
+.visual .circle{position:absolute;left:0;top:450px;width:210px;height:210px;border-radius:999px;border:8px solid var(--white);overflow:hidden;background:var(--aqua-2);box-shadow:0 16px 36px -12px rgba(13,43,51,.3)}
+.hang-tag{position:absolute;left:0;top:170px;width:92px;background:var(--coral);color:var(--ink);border-radius:12px;padding:30px 6px 14px;text-align:center;transform:rotate(-6deg);transform-origin:46px 16px;box-shadow:0 12px 20px -8px rgba(13,43,51,.3)}
+.hang-tag::before{content:"";position:absolute;left:50%;top:10px;width:12px;height:12px;margin-left:-6px;border-radius:999px;background:var(--aqua);box-shadow:inset 0 0 0 2px var(--coral-deep)}
+.hang-tag .n{display:block;font-family:var(--display);font-size:40px;line-height:.9;font-weight:800}
+.hang-tag .l{display:block;margin-top:4px;font-size:11px;font-weight:800;letter-spacing:.16em}
+.hang-tag .rule{display:block;width:26px;height:1px;background:rgba(13,43,51,.45);margin:9px auto 8px}
+.hang-tag .e{display:block;font-family:var(--display);font-size:12px;font-weight:700;line-height:1.3}
+.hang-tag .e .tbc{font-size:11px}
+
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(13,43,51,.14);background:rgba(255,255,255,.75);border-radius:999px;padding:4px 14px 4px 4px}
+.pill b{background:var(--teal);color:var(--white);border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.14em;padding:6px 10px}
+.pill span{font-size:12px;font-weight:700;letter-spacing:.03em}
+h1{position:relative;margin:16px 0 0;font-family:var(--display);font-size:46px;line-height:.98;font-weight:700;letter-spacing:-.03em;color:var(--ink)}
+h1 .yr{position:relative;color:var(--teal);font-weight:800}
+h1 .yr .sparkle{width:20px;height:20px;right:-22px;top:-6px}
+.hero .sub{margin:18px 0 0;font-size:17px;line-height:1.6;color:var(--slate);max-width:520px}
+
+/* gift-tag price card */
+.price-tag{position:relative;margin-top:24px;max-width:520px;background:var(--white);border-radius:18px;display:flex;align-items:center;gap:16px;padding:16px 18px 16px 44px;box-shadow:0 18px 40px -12px rgba(13,43,51,.16)}
+.price-tag .hole{position:absolute;left:16px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:999px;background:var(--aqua);box-shadow:inset 0 0 0 2px var(--sand)}
+.price-tag .tie{position:absolute;left:-21px;top:50%;width:52px;height:40px;margin-top:-26px;overflow:visible}
+.price-tag .price{font-family:var(--display);font-size:56px;line-height:.85;font-weight:800;color:var(--teal);letter-spacing:-.045em}
+.price-tag .rule{width:0;align-self:stretch;border-left:1.5px dashed var(--sand)}
+.price-tag .meta{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.price-tag .worth{font-size:14px;font-weight:600;color:var(--slate);white-space:nowrap}
+.price-tag .worth s{font-weight:800;color:var(--ink);text-decoration-color:var(--coral);text-decoration-thickness:2px}
+.price-tag .chip{background:var(--coral);color:var(--ink);font-size:11px;line-height:1.25;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:5px 10px}
+.hero-cta{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.hero-cta .btn{width:100%}
+.hero-cta .urgency{font-size:14px;line-height:1.5;color:var(--slate);text-align:center}
+.hero-cta .urgency strong{color:var(--teal);font-weight:800}
+.trust{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:6px;font-size:14px;color:var(--ink)}
+.stars{color:var(--coral);letter-spacing:2px}
+
+/* ---------- Offer strip ---------- */
+.strip{background:var(--teal);color:var(--cream);overflow:hidden}
+.strip-row{display:flex;gap:16px;align-items:center;white-space:nowrap;padding:14px 20px;font-family:var(--display);font-size:18px;letter-spacing:-.02em}
+.strip-row img{width:12px;height:12px}
+.strip-row .hl{background:var(--mint);color:var(--ink);border-radius:999px;padding:2px 14px}
+
+/* ---------- 3. Problem ---------- */
+.problem-grid{display:flex;flex-direction:column;gap:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips span{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:8px 14px 8px 10px;font-size:14px;font-weight:700;color:var(--ink)}
+.chips svg{width:20px;height:20px;color:var(--teal)}
+.reset-line{display:flex;align-items:center;gap:14px;margin:28px 0 0;font-family:var(--display);font-size:28px;font-weight:800;letter-spacing:-.025em;color:var(--ink)}
+.reset-line::before{content:"";width:36px;height:3px;border-radius:3px;background:var(--coral)}
+.reset-line em{color:var(--teal)}
+.photo-box{position:relative;width:320px;height:400px;margin:0 auto}
+.photos{position:absolute;left:0;top:0;width:480px;height:600px;transform:scale(.6667);transform-origin:0 0}
+.photos .outline{position:absolute;right:0;top:0;width:400px;height:536px;border:1px solid var(--sand);border-radius:200px 200px 0 0}
+.photos .big{position:absolute;right:24px;top:24px;width:400px;height:536px;object-fit:cover;border-radius:200px 200px 0 0}
+.photos .small{position:absolute;left:0;bottom:0;width:224px;height:224px;object-fit:cover;border-radius:999px;border:8px solid var(--cream)}
+
+/* ---------- 4. What's included ---------- */
+.dark{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.dark .h2{color:var(--cream)}
+.dark .h2 em{color:var(--mint)}
+.inc-grid{display:flex;flex-direction:column;gap:32px;margin-top:32px}
+.inc-side{display:flex;flex-direction:column;align-items:center;gap:20px}
+.ph{background:#16404A;color:var(--soft);border:1.5px dashed rgba(168,198,203,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-size:13px;line-height:1.45;padding:20px}
+.ph b{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.video-slot{width:100%;max-width:260px;aspect-ratio:4/5;border-radius:22px}
+.small-note{display:flex;gap:12px;align-items:center;background:rgba(127,240,230,.08);border:1px solid rgba(127,240,230,.25);border-radius:16px;padding:14px 18px;font-size:15px;line-height:1.5;max-width:420px}
+.small-note svg{flex:0 0 26px;color:var(--mint)}
+.inc-side .btn{width:100%;max-width:420px}
+.receipt{background:var(--white);color:var(--text);border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.receipt .head{display:flex;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1.5px dashed var(--sand);font-size:10px;letter-spacing:.16em;font-weight:800;color:var(--slate)}
+.receipt .head span:last-child{color:var(--teal)}
+.receipt ul{list-style:none;margin:0;padding:4px 20px}
+.receipt li{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--peach);font-size:16px;font-weight:800;color:var(--ink);line-height:1.35}
+.receipt li:last-child{border-bottom:0}
+.receipt .ico{flex:0 0 40px;width:40px;height:40px;border-radius:999px;background:var(--peach);color:var(--teal);display:flex;align-items:center;justify-content:center}
+.receipt .ico svg{width:20px;height:20px}
+.receipt li .t{flex:1;min-width:0}
+.receipt .tick{flex:0 0 22px;color:var(--teal)}
+.receipt .bonus{background:var(--coral);color:var(--ink);font-size:11px;font-weight:800;letter-spacing:.1em;border-radius:999px;padding:5px 10px}
+.receipt .foot{position:relative;border-top:1.5px dashed var(--sand);padding:18px 20px 22px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+.receipt .foot::before,.receipt .foot::after{content:"";position:absolute;top:-13px;width:26px;height:26px;border-radius:999px;background:var(--ink)}
+.receipt .foot::before{left:-13px}.receipt .foot::after{right:-13px}
+.receipt .worth{font-family:var(--display);font-size:17px;color:var(--ink)}
+.receipt .worth s{color:var(--coral);text-decoration-color:var(--ink);text-decoration-thickness:2px;font-weight:800}
+.receipt .yours{font-family:var(--display);font-size:24px;font-weight:800;color:var(--ink)}
+.receipt .yours span{color:var(--teal)}
+
+/* ---------- 5. Gift ---------- */
+.gift{background:var(--peach);position:relative;overflow:hidden}
+.gift-grid{display:flex;flex-direction:column;gap:40px}
+.gift .say{margin:18px 0 0;font-family:var(--display);font-size:22px;line-height:1.25;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.gift .btn{margin-top:26px}
+.voucher-box{position:relative;width:320px;height:250px;margin:0 auto}
+.voucher-scale{position:absolute;left:0;top:0;width:440px;height:344px;transform:scale(.7273);transform-origin:0 0}
+.voucher{position:absolute;left:14px;top:22px;width:412px;height:290px;background:var(--white);border-radius:20px;transform:rotate(-3deg);box-shadow:0 30px 50px -18px rgba(13,43,51,.3);overflow:hidden}
+.voucher .rv{position:absolute;left:84px;top:0;width:32px;height:100%;background:var(--coral)}
+.voucher .rh{position:absolute;left:0;top:196px;width:100%;height:32px;background:var(--coral)}
+.voucher .rv::after,.voucher .rh::after{content:"";position:absolute;background:var(--coral-deep);opacity:.35}
+.voucher .rv::after{left:6px;top:0;width:2px;height:100%}
+.voucher .rh::after{left:0;top:6px;width:100%;height:2px}
+.voucher .body{position:absolute;left:152px;top:28px;right:26px}
+.voucher .kicker{font-size:11px;font-weight:800;letter-spacing:.2em;color:var(--teal)}
+.voucher .title{margin-top:8px;font-family:var(--display);font-size:25px;line-height:1.05;font-weight:800;letter-spacing:-.025em;color:var(--ink)}
+.voucher .field{display:flex;gap:10px;align-items:baseline;margin-top:14px;font-size:14px;color:var(--slate)}
+.voucher .field b{flex:1;border-bottom:1.5px dotted var(--sand);padding-bottom:2px;font-family:var(--display);font-size:18px;color:var(--ink)}
+.voucher .bottom{position:absolute;left:152px;right:22px;top:244px;font-size:13px;font-weight:700;color:var(--slate)}
+.voucher-bow{position:absolute;left:66px;top:200px;width:96px;transform:rotate(-3deg);filter:drop-shadow(0 6px 8px rgba(13,43,51,.2))}
+
+/* ---------- 6. New Year ---------- */
+.ny{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.ny .eyebrow{color:var(--mint)}
+.ny .h2{color:var(--cream)}
+.ny .h2 em{color:var(--mint)}
+.ny-year{position:absolute;right:-20px;bottom:-40px;font-family:var(--display);font-weight:900;font-size:180px;line-height:1;letter-spacing:-.06em;color:rgba(127,240,230,.06);pointer-events:none}
+.ny-grid{position:relative;display:grid;grid-template-areas:"head" "cal" "act";gap:32px}
+.ny-head{grid-area:head}.ny-cal{grid-area:cal}.ny-act{grid-area:act}
+.ny-act .closing{margin-top:0}
+.ny .closing{display:flex;gap:12px;align-items:flex-start;margin:24px 0 0;font-size:17px;line-height:1.6;color:var(--cream)}
+.ny .closing svg{flex:0 0 24px;color:var(--mint);margin-top:2px}
+.ny .btn{margin-top:24px}
+.cal{position:relative;max-width:420px;width:100%;margin:0 auto;background:var(--cream);color:var(--ink);border-radius:20px;overflow:hidden;transform:rotate(2deg);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.cal .top{position:relative;background:var(--coral);padding:26px 24px 16px;text-align:center}
+.cal .rings{position:absolute;left:0;right:0;top:9px;display:flex;justify-content:center;gap:120px}
+.cal .rings span{width:12px;height:12px;border-radius:999px;background:var(--ink)}
+.cal .month{font-family:var(--display);font-size:30px;line-height:1;font-weight:800;letter-spacing:-.02em}
+.cal .year{margin-top:4px;font-size:12px;font-weight:800;letter-spacing:.3em}
+.cal ul{list-style:none;margin:0;padding:10px 24px 22px}
+.cal li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px dashed var(--sand);font-size:17px;line-height:1.45;font-weight:600;color:var(--slate)}
+.cal li:last-child{border-bottom:0;color:var(--ink);font-weight:800}
+.cal .mk{flex:0 0 30px;width:30px;height:30px;border-radius:999px;display:flex;align-items:center;justify-content:center}
+.cal .no{background:#FFE4DA;color:var(--coral-deep)}
+.cal .yes{background:var(--teal);color:var(--white)}
+.cal .mk svg{width:16px;height:16px}
+
+/* ---------- 7. Your 4 weeks ---------- */
+.weeks{display:flex;flex-direction:column;gap:16px;margin-top:32px}
+.week{display:flex;gap:16px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:10px 16px 10px 10px}
+.week .ph-img{position:relative;flex:0 0 104px}
+.week img{width:104px;height:124px;object-fit:cover;border-radius:52px 52px 12px 12px}
+.week .num{position:absolute;right:-8px;bottom:-6px;width:34px;height:34px;border-radius:999px;border:3px solid var(--white);background:var(--peach);color:var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:15px;font-weight:800}
+.week:last-child .num{background:var(--teal);color:var(--white)}
+.week .wk{font-size:11px;letter-spacing:.18em;font-weight:800;color:var(--teal)}
+.week h3{margin:4px 0 0;font-family:var(--display);font-size:19px;line-height:1.1;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.week p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--slate)}
+
+/* ---------- 8. Meet Pramod ---------- */
+.teal{background:var(--teal);color:var(--cream);position:relative;overflow:hidden}
+.teal .h2{color:var(--cream)}
+.teal .h2 em{color:var(--peach)}
+.pramod-grid{display:flex;flex-direction:column;gap:36px}
+.pramod-box{position:relative;width:320px;height:453px;margin:0 auto}
+.pramod{position:absolute;left:0;top:0;width:480px;height:680px;transform:scale(.6667);transform-origin:0 0}
+.pramod img{position:absolute;left:0;top:0;width:440px;height:600px;object-fit:cover;border-radius:220px 220px 0 0}
+.stats{position:absolute;right:0;bottom:0;width:360px;background:var(--white);color:var(--ink);border-radius:20px;display:grid;grid-template-columns:repeat(3,1fr);padding:22px 10px;box-shadow:0 24px 50px rgba(13,43,51,.3)}
+.stats div{text-align:center;padding:0 6px}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font-family:var(--display);font-size:24px;line-height:1;font-weight:800;letter-spacing:-.03em}
+.stats span{display:block;margin-top:6px;font-size:12px;line-height:1.3;color:var(--slate)}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.badges span{border:1px solid rgba(255,251,245,.45);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700}
+
+/* ---------- 9. Reviews ---------- */
+.rev-head .big{display:block;font-family:var(--display);font-size:84px;line-height:1;font-weight:800;letter-spacing:-.04em;color:var(--ink)}
+.rev-head .stars{display:block;margin-top:10px;font-size:22px;letter-spacing:4px}
+.rev-head .h2{margin-top:10px;font-size:28px}
+.rev-grid{display:flex;flex-direction:column;gap:24px;margin-top:28px}
+.quote-dark{margin:0;background:var(--ink);color:var(--cream);border-radius:24px;padding:28px 24px}
+.quote-dark blockquote{margin:14px 0 0;font-family:var(--display);font-size:20px;line-height:1.25;letter-spacing:-.02em}
+.quote-dark figcaption{margin-top:18px;font-size:14px;color:var(--soft)}
+.quote-dark figcaption strong{color:var(--cream);margin-left:6px}
+.phones{background:var(--peach);border-radius:180px 180px 24px 24px;padding:72px 16px 44px;display:flex;justify-content:center;gap:14px;align-items:flex-start}
+.phone{position:relative;flex:0 1 150px;min-width:0}
+.phone:nth-child(2){margin-top:40px}
+.phone .frame{aspect-ratio:9/16;border-radius:24px;border:6px solid var(--ink);overflow:hidden;background:var(--ink);box-shadow:0 24px 48px rgba(13,43,51,.18)}
+.phone video{width:100%;height:100%;object-fit:cover}
+.phone button{position:absolute;inset:0;width:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.phone .play{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:5px 12px 5px 5px;background:var(--white);border-radius:999px;box-shadow:0 10px 24px rgba(13,43,51,.16);white-space:nowrap;font-family:var(--body);font-size:12px;font-weight:700;color:var(--ink)}
+.phone .play i{width:26px;height:26px;border-radius:999px;background:var(--teal);color:var(--white);display:flex;align-items:center;justify-content:center}
+.rev-cards{display:flex;flex-direction:column;gap:14px;margin-top:24px}
+.rev-card{margin:0;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:24px}
+.rev-card blockquote{margin:0;font-family:var(--display);font-size:17px;line-height:1.35;letter-spacing:-.015em;color:var(--ink)}
+.rev-card figcaption{margin-top:14px;font-size:13px;color:var(--slate)}
+.rev-card figcaption strong{color:var(--ink);margin-left:6px}
+
+/* ---------- 10. Location ---------- */
+.loc{background:var(--peach)}
+.loc-grid{display:grid;grid-template-areas:"head" "map" "info"}
+.loc-grid .h2{grid-area:head;margin-bottom:24px}
+.loc-grid .map{grid-area:map}
+.loc-grid .info{grid-area:info}
+.info{position:relative;z-index:1;margin:-40px 12px 0;background:var(--white);border-radius:22px;padding:4px 22px;box-shadow:0 20px 44px rgba(13,43,51,.1)}
+.info div{display:flex;gap:14px;padding:16px 0;font-size:16px;line-height:1.5}
+.info div+div{border-top:1px solid var(--peach)}
+.info svg{flex:0 0 22px;width:22px;height:22px;color:var(--teal);margin-top:1px}
+.info strong{color:var(--ink)}
+.map{height:300px;border-radius:22px;overflow:hidden;background:var(--line)}
+.map iframe{border:0;width:100%;height:100%;display:block}
+
+/* ---------- 11. FAQ ---------- */
+.faq-list{display:flex;flex-direction:column;gap:10px;margin-top:28px}
+.faq-list details{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.faq-list summary{display:flex;align-items:center;gap:14px;cursor:pointer;list-style:none;font-size:17px;font-weight:800;color:var(--ink);line-height:1.35}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary span{flex:1}
+.faq-list summary i{flex:0 0 30px;width:30px;height:30px;border-radius:999px;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px;font-weight:400}
+.faq-list summary i::before{content:"+"}
+.faq-list details[open] summary i{background:var(--ink);color:var(--cream)}
+.faq-list details[open] summary i::before{content:"−"}
+.faq-list p{margin:10px 0 0;font-size:16px;line-height:1.65}
+
+/* ---------- 12. Final CTA ---------- */
+.final{text-align:center;padding:96px 0 80px}
+.final .arch-line{position:absolute;left:50%;border:1px solid rgba(255,251,245,.25);pointer-events:none}
+.final .a1{top:60px;width:360px;height:620px;margin-left:-180px;border-radius:180px 180px 0 0}
+.final .a2{top:96px;width:300px;height:600px;margin-left:-150px;border-radius:150px 150px 0 0;border-color:rgba(255,251,245,.15)}
+.final .inner{position:relative;max-width:760px;margin:0 auto}
+.final .bow{width:120px;margin:0 auto}
+.final .h2{margin-top:18px;font-size:38px}
+.final .facts{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:22px}
+.final .facts span{background:rgba(255,251,245,.12);border:1px solid rgba(255,251,245,.3);border-radius:999px;padding:8px 16px;font-family:var(--display);font-size:18px;font-weight:800}
+.final .facts span.hl{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.final .btn{margin-top:28px;width:100%;max-width:360px}
+.final .ends{margin-top:18px;font-size:14px}
+
+footer{background:var(--ink-deep);color:var(--soft);font-size:13px}
+footer .wrap{display:flex;flex-direction:column;align-items:center;gap:12px;padding-top:28px;padding-bottom:28px;text-align:center}
+footer img{height:36px;width:auto}
+
+/* ---------- Mobile sticky bar (Wix: pin to screen, this page only) ---------- */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--ink);color:var(--cream);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px rgba(7,30,36,.25)}
+.sticky .k{font-size:10px;font-weight:800;letter-spacing:.16em;color:var(--mint)}
+.sticky .p{font-family:var(--display);font-size:22px;font-weight:800;line-height:1.1}
+.sticky .p small{font-family:var(--body);font-size:12px;font-weight:600;color:var(--soft)}
+.sticky .btn{height:48px;padding:0 20px;font-size:15px}
+
+/* ============================================================
+   Desktop (960px and up)
+   ============================================================ */
+@media (min-width:960px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .wrap{padding:0 40px}
+  .sec{padding:120px 0}
+  .h2{font-size:50px}
+  .lead{font-size:19px}
+  .banner{font-size:14px;padding:12px 24px}
+
+  .hero{padding:22px 0 96px}
+  .hero-bg-arch{display:block}
+  .hero-top{justify-content:space-between}
+  .hero-top .logo{height:56px}
+  .hero-top .rating{display:flex;align-items:center;gap:8px;font-size:14px}
+  .hero-grid{flex-direction:row;align-items:center;gap:64px;margin-top:36px}
+  .hero-copy{flex:1 1 auto;min-width:0;order:1}
+  .visual-box{flex:0 0 480px;width:480px;height:660px;margin:0;order:2}
+  .price-tag .tie{left:-16px}
+  .visual{transform:none}
+  .pill{padding:5px 16px 5px 5px;gap:10px}
+  .pill b{font-size:11px;padding:7px 12px}
+  .pill span{font-size:14px}
+  h1{margin-top:24px;font-size:80px}
+  h1 .yr .sparkle{width:28px;height:28px;right:-30px;top:-4px}
+  .hero .sub{font-size:20px;margin-top:24px}
+  .price-tag{margin-top:32px;padding:20px 28px 20px 56px;gap:24px;border-radius:20px}
+  .price-tag .hole{left:20px;width:16px;height:16px;margin-top:-8px}
+  .price-tag .price{font-size:88px}
+  .price-tag .worth{font-size:19px}
+  .price-tag .chip{font-size:13px;padding:7px 14px}
+  .hero-cta{flex-direction:row;align-items:center;gap:22px;margin-top:28px}
+  .hero-cta .btn{width:auto;height:64px;padding:0 40px;font-size:18px}
+  .hero-cta .urgency{text-align:left}
+  .hero .trust{display:none}
+
+  .strip-row{justify-content:center;gap:28px;padding:20px 0;font-size:23px}
+
+  .problem-grid{flex-direction:row-reverse;align-items:center;gap:88px}
+  .problem-grid > div{flex:1 1 0;min-width:0}
+  .photo-box{width:480px;height:600px;flex:0 0 480px !important}
+  .photos{transform:none}
+  .chips span{font-size:15px;padding:10px 16px 10px 12px}
+  .reset-line{font-size:34px}
+
+  .inc-grid{flex-direction:row;align-items:flex-start;gap:56px;margin-top:56px}
+  .inc-side{flex:0 0 380px;align-items:stretch}
+  .video-slot{max-width:none}
+  .receipt{flex:1 1 auto}
+  .receipt .head{padding:20px 32px;font-size:11px}
+  .receipt ul{padding:4px 32px}
+  .receipt li{padding:18px 0;font-size:18px;gap:16px}
+  .receipt .ico{flex-basis:44px;width:44px;height:44px}
+  .receipt .foot{padding:22px 32px 26px}
+  .receipt .worth{font-size:19px}
+  .receipt .yours{font-size:30px}
+
+  .gift-grid{flex-direction:row;align-items:center;gap:80px}
+  .gift-grid > div{flex:1 1 0;min-width:0}
+  .voucher-box{width:440px;height:344px;flex:0 0 440px !important}
+  .voucher-scale{transform:none}
+  .gift .say{font-size:28px}
+
+  .ny-year{font-size:340px;right:-30px;bottom:-80px}
+  .ny-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"head cal" "act cal";column-gap:80px;row-gap:28px;align-items:end}
+  .ny-act{align-self:start}
+  .ny-cal{align-self:center}
+  .cal{max-width:460px}
+  .cal .month{font-size:36px}
+  .cal li{font-size:19px}
+
+  .weeks{flex-direction:row;align-items:flex-start;gap:24px;margin-top:64px}
+  .week{flex:1 1 0;min-width:0;flex-direction:column;align-items:stretch;background:none;border:0;padding:0;text-align:center}
+  .week:nth-child(even){margin-top:40px}
+  .week .ph-img{flex:none}
+  .week img{width:100%;height:300px;border-radius:999px 999px 0 0}
+  .week .num{left:50%;right:auto;bottom:-30px;margin-left:-30px;width:60px;height:60px;border-width:5px;border-color:var(--cream);font-size:22px}
+  .week .txt{margin-top:44px}
+  .week h3{font-size:23px}
+  .week p{font-size:16px}
+
+  .pramod-grid{flex-direction:row;align-items:center;gap:88px}
+  .pramod-grid > div{flex:1 1 0;min-width:0}
+  .pramod-box{width:480px;height:680px;flex:0 0 480px !important;margin:0}
+  .pramod{transform:none}
+
+  .rev-top{display:flex;gap:64px;align-items:stretch}
+  .rev-left{flex:5 1 0;min-width:0;display:flex;flex-direction:column}
+  .rev-head .big{font-size:120px}
+  .rev-head .h2{font-size:36px}
+  .quote-dark{flex:1;margin-top:36px;padding:40px}
+  .quote-dark blockquote{font-size:25px}
+  .rev-grid{flex:7 1 0;min-width:0;display:flex}
+  .phones{flex:1 1 auto;min-width:0;border-radius:260px 260px 28px 28px;padding:112px 32px 64px;gap:28px}
+  .phone{flex-basis:236px}
+  .phone:nth-child(2){margin-top:56px}
+  .phone .frame{border-radius:32px;border-width:8px}
+  .phone .play{font-size:14px;padding:6px 16px 6px 6px;bottom:-20px}
+  .phone .play i{width:30px;height:30px}
+  .rev-grid{margin-top:0}
+  .rev-cards{flex-direction:row;gap:24px}
+  .rev-card{flex:1 1 0;padding:30px 32px}
+  .rev-card blockquote{font-size:19px}
+
+  .loc-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"head map" "info map";column-gap:80px;align-items:end}
+  .loc-grid .h2{margin-bottom:0}
+  .loc-grid .info{align-self:start}
+  .info{margin:36px 0 0;padding:8px 28px}
+  .info div{font-size:18px;padding:20px 0}
+  .map{height:520px;border-radius:28px}
+
+  .faq-wrap{display:flex;gap:80px;align-items:flex-start}
+  .faq-wrap > div:first-child{flex:0 0 300px}
+  .faq-wrap .h2{font-size:92px;line-height:.95}
+  .faq-list{flex:1 1 auto;margin-top:0;gap:12px}
+  .faq-list details{padding:24px 28px;border-radius:20px}
+  .faq-list summary{font-size:20px}
+  .faq-list p{font-size:17px}
+
+  .final{padding:140px 0 120px}
+  .final .a1{width:640px;height:760px;margin-left:-320px;border-radius:320px 320px 0 0}
+  .final .a2{width:560px;height:720px;margin-left:-280px;border-radius:280px 280px 0 0}
+  .final .bow{width:150px}
+  .final .h2{font-size:60px}
+  .final .facts span{font-size:22px;padding:10px 20px}
+  .final .btn{width:auto;height:66px;padding:0 48px;font-size:18px}
+
+  footer .wrap{flex-direction:row;justify-content:space-between;text-align:left}
+}
+</style>
+</head>
+<body>
+
+<!-- 1. Top banner -->
+<div class="banner">
+  <b>CHRISTMAS + NEW YEAR</b> at Yoga Tribe, Rouse Hill <span class="dot">·</span> <span class="chip">Only 15 spots</span> <span class="dot">·</span> Ends <span class="tbc">[date]</span>
+</div>
+
+<!-- 2. Hero -->
+<section class="hero">
+  <div class="hero-bg-arch" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-top">
+      <img class="logo" src="images/yoga-tribe-logo-ink.png" alt="Yoga Tribe Holistic Services">
+      <div class="rating"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span><strong>5.0</strong> from 170 Google reviews</span></div>
+    </div>
+
+    <div class="hero-grid">
+      <!-- Wrapped-gift visual: arch video tied with a bow, a gift tag on a string, small circle video -->
+      <div class="visual-box">
+        <div class="visual">
+          <div class="outline" aria-hidden="true"></div>
+          <div class="arch"><video src="https://res.cloudinary.com/dioeyogmb/video/upload/v1794820780/exercsing_video_1_n7ye9h.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+          <svg class="string" viewBox="0 0 480 660" aria-hidden="true"><path d="M254 86 C 196 100, 98 116, 46 184" fill="none" stroke="#E8603A" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <div class="hang-tag" role="img" aria-label="Only 15 spots, offer ends [date]">
+            <span class="n">15</span><span class="l">SPOTS</span><span class="rule"></span><span class="e">ends<br><span class="tbc">[date]</span></span>
+          </div>
+          <img class="bow" src="images/bow.svg" alt="">
+          <div class="circle"><video src="https://res.cloudinary.com/dioeyogmb/video/upload/v1794820789/exerscing_video_2_nnuq2h.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+          <img class="sparkle twinkle" src="images/sparkle.svg" alt="" style="left: 452px; top: 30px; width: 24px">
+          <img class="sparkle twinkle late" src="images/sparkle.svg" alt="" style="left: 400px; top: 4px; width: 14px">
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <div class="pill"><b>CHRISTMAS + NEW YEAR</b><span>4-Week Mobility Reset</span></div>
+        <h1>Start <span class="yr">2027<img class="sparkle twinkle" src="images/sparkle.svg" alt=""></span><br>moving freely.</h1>
+        <p class="sub">The 4-Week Mobility Reset. Small-group Reformer Pilates and yoga in Rouse Hill, led by a yoga therapist.</p>
+
+        <div class="price-tag">
+          <svg class="tie" viewBox="0 0 52 40" aria-hidden="true"><path d="M44 26 C 30 26, 18 10, 4 4 M44 26 C 30 28, 16 34, 2 38" fill="none" stroke="#FF7A50" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <span class="hole" aria-hidden="true"></span>
+          <span class="price">$250</span>
+          <span class="rule" aria-hidden="true"></span>
+          <span class="meta">
+            <span class="worth">worth <s>$499+</s></span>
+            <span class="chip">Christmas and New Year offer</span>
+          </span>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-teal" href="#claim">Claim my spot <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <span class="urgency"><strong>Only 15 spots.</strong> Ends <span class="tbc">[date]</span>.</span>
+        </div>
+        <div class="trust"><span class="stars" aria-label="5 out of 5 stars">★</span><span><strong>5.0</strong> from 170 Google reviews</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Offer strip -->
+<div class="strip">
+  <div class="strip-row d">
+    <span>Start 2027 moving freely</span><img src="images/sparkle.svg" alt=""><span class="hl">Only 15 spots</span><img src="images/sparkle.svg" alt=""><span>Buy now, start in January</span><img src="images/sparkle.svg" alt=""><span>A gift they'll actually use</span>
+  </div>
+</div>
+
+<!-- 3. Problem -->
+<section class="sec">
+  <div class="wrap problem-grid">
+    <div>
+      <h2 class="h2">The holidays are great. <em>Your body might not agree.</em></h2>
+      <div class="chips">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 16h14M6.5 16l1.6-5h7.8l1.6 5M4 16v3h3v-3M17 16v3h3v-3"/><circle cx="8" cy="13.5" r=".6" fill="currentColor"/><circle cx="16" cy="13.5" r=".6" fill="currentColor"/></svg>Long drives</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/></svg>Late nights</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM5 17v2M19 17v2"/></svg>More sitting, less moving</span>
+      </div>
+      <p class="lead">By January your hips feel tight. Your back feels stiff. Getting off the couch takes a bit more effort.</p>
+      <p class="reset-line">This is your <em>reset.</em></p>
+    </div>
+    <div class="photo-box">
+      <div class="photos">
+        <div class="outline" aria-hidden="true"></div>
+        <img class="big" src="images/back-stretch.jpg" alt="Woman seen from behind stretching her shoulders and upper back">
+        <img class="small" src="images/hand-lower-back.jpg" alt="Hand pressed on a stiff lower back">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. What's included -->
+<section class="sec dark">
+  <div class="wrap">
+    <h2 class="h2">Everything you get <em>in 4 weeks</em></h2>
+    <div class="inc-grid">
+      <div class="inc-side">
+        <div class="ph video-slot"><b>Offer video</b>Pramod on the Christmas + New Year offer. Film a new one, or reuse the Black Friday video only if it never says "Black Friday".</div>
+        <div class="small-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.5c3 0 5.5 2 5.5 5.5"/></svg><span>Small classes of 6, so you always get attention.</span></div>
+        <a class="btn btn-teal" href="#claim">Claim my spot <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <div class="receipt">
+        <div class="head"><span>4-WEEK MOBILITY RESET</span><span>CHRISTMAS + NEW YEAR</span></div>
+        <ul>
+          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 15.5h19M5 15.5v4M19 15.5v4M7.5 15.5l2.5-6h6l1.5 6"/><circle cx="13" cy="6" r="1.8"/></svg></span><span class="t">2 Reformer Pilates classes a week</span><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+          <li><span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M16 25c-3.4-2.6-5-6-5-9.6 0-3 1.8-6.4 5-8.9 3.2 2.5 5 5.9 5 8.9 0 3.6-1.6 7-5 9.6z"/><path d="M16 25c-4.2 0-9.4-2.6-11.8-8 3-.8 6-.3 8.3 1.2"/><path d="M16 25c4.2 0 9.4-2.6 11.8-8-3-.8-6-.3-8.3 1.2"/></svg></span><span class="t">Unlimited yoga classes</span><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="5" r="2.3"/><path d="M12 8v7M7 11h10M9 21l3-6 3 6"/></svg></span><span class="t">A 1:1 mobility check with Pramod</span><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span class="t">Women's health workshop</span><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.5c3 0 5.5 2 5.5 5.5"/></svg></span><span class="t">Bring-a-friend pass</span><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></li>
+          <li><span class="ico" style="background: var(--teal); color: var(--white)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="t">Membership price lock when you finish</span><span class="bonus">BONUS</span></li>
+        </ul>
+        <div class="foot">
+          <span class="worth">Worth <s>$499+</s></span>
+          <span class="yours">Yours for <span>$250.</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Gift (drop this section and the gift FAQ if Momence can't sell gifts) -->
+<section class="sec gift">
+  <div class="wrap gift-grid">
+    <div class="voucher-box" aria-hidden="true">
+      <div class="voucher-scale">
+        <div class="voucher">
+          <div class="rv"></div><div class="rh"></div>
+          <div class="body">
+            <div class="kicker">A GIFT FROM YOGA TRIBE</div>
+            <div class="title">4-Week Mobility Reset</div>
+            <div class="field">To: <b>Mum</b></div>
+            <div class="field">From: <b>You</b></div>
+          </div>
+          <div class="bottom">They start whenever suits them</div>
+        </div>
+        <img class="voucher-bow" src="images/bow.svg" alt="">
+        <img class="sparkle twinkle" src="images/sparkle.svg" alt="" style="left: 404px; top: 0; width: 26px">
+        <img class="sparkle twinkle late" src="images/sparkle.svg" alt="" style="left: 0; top: 300px; width: 16px">
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow"><img src="images/sparkle.svg" alt="">Christmas gift idea</span>
+      <h2 class="h2" style="margin-top: 14px">A gift they'll <em>actually use.</em></h2>
+      <p class="say">Skip the candle. Give 4 weeks of feeling better.</p>
+      <p class="lead">Buy the Mobility Reset for your mum, sister, partner or friend. They start whenever suits them.</p>
+      <a class="btn btn-coral" href="#claim">Gift the Reset <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="tbc-note"><span>⚑</span><span><strong>To confirm with Pramod:</strong> whether Momence supports gift purchases. If not, remove this section and the gift FAQ.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. New Year -->
+<section class="sec ny">
+  <div class="ny-year" aria-hidden="true">2027</div>
+  <img class="sparkle twinkle" src="images/sparkle.svg" alt="" style="left: 8%; top: 48px; width: 18px">
+  <img class="sparkle twinkle late" src="images/sparkle.svg" alt="" style="right: 10%; top: 90px; width: 26px">
+  <div class="wrap ny-grid">
+    <div class="ny-head">
+      <span class="eyebrow"><img src="images/sparkle.svg" alt="">New Year</span>
+      <h2 class="h2" style="margin-top: 14px">A resolution <em>that's easy to keep.</em></h2>
+    </div>
+    <div class="ny-act">
+      <p class="closing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Buy now and start in January when life calms down.</span></p>
+      <a class="btn btn-teal" href="#claim">Claim my spot <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="ny-cal">
+      <div class="cal">
+        <div class="top"><div class="rings" aria-hidden="true"><span></span><span></span></div><div class="month">January</div><div class="year">2027</div></div>
+        <ul>
+          <li><span class="mk no" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span>No crash diets.</span></li>
+          <li><span class="mk no" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span>No intense bootcamp.</span></li>
+          <li><span class="mk yes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Just 4 weeks of gentle, guided movement that fits your week.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Your 4 weeks -->
+<section class="sec">
+  <div class="wrap">
+    <h2 class="h2">What your <em>4 weeks</em> look like</h2>
+    <div class="weeks">
+      <article class="week"><div class="ph-img"><img src="images/week1-breath.jpg" alt="Woman seated cross-legged on a mat, hands at heart"><span class="num">1</span></div><div class="txt"><div class="wk">WEEK 1</div><h3>Your 1:1 mobility check</h3><p>We see where you're tight and set your starting point.</p></div></article>
+      <article class="week"><div class="ph-img"><img src="images/week2-pilates.jpg" alt="Woman on a Reformer Pilates machine"><span class="num">2</span></div><div class="txt"><div class="wk">WEEK 2</div><h3>Build the habit</h3><p>Reformer and yoga, at your pace.</p></div></article>
+      <article class="week"><div class="ph-img"><img src="images/week3-hips.jpg" alt="Woman in a hip stretch on a yoga mat"><span class="num">3</span></div><div class="txt"><div class="wk">WEEK 3</div><h3>Feel the difference</h3><p>Easier mornings, less stiffness.</p></div></article>
+      <article class="week"><div class="ph-img"><img src="images/week4-sound-bath.jpg" alt="Hands holding a brass singing bowl"><span class="num">4</span></div><div class="txt"><div class="wk">WEEK 4</div><h3>Move with confidence</h3><p>Lock in your member price if you want to keep going.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Meet Pramod -->
+<section class="sec teal">
+  <div class="wrap pramod-grid">
+    <div class="pramod-box">
+      <div class="pramod">
+        <img src="images/pramod-portrait.jpg" alt="Pramod, yoga therapist and founder of Yoga Tribe">
+        <div class="stats">
+          <div><b>14 yrs</b><span>classical yoga teaching</span></div>
+          <div><b>Master's</b><span>in Yoga Therapy</span></div>
+          <div><b>3,000+</b><span>students taught</span></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2 class="h2">Guided by a yoga therapist, <em>not just an instructor</em></h2>
+      <p class="lead">Pramod founded Yoga Tribe in 2020. He has 14 years of classical yoga teaching experience, a Master's in Yoga Therapy, and has taught over 3,000 students. Yoga Tribe is registered with Yoga Australia and Yoga Alliance.</p>
+      <p class="lead" style="margin-top: 12px">Classes are small, welcoming and beginner friendly, with options for every body.</p>
+      <div class="badges"><span>Registered with Yoga Australia</span><span>Registered with Yoga Alliance</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Reviews -->
+<section class="sec">
+  <div class="wrap">
+    <div class="rev-top">
+      <div class="rev-left">
+        <div class="rev-head">
+          <span class="big" aria-hidden="true">5.0</span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <h2 class="h2">5.0 stars from <em>170 Google reviews</em></h2>
+        </div>
+        <figure class="quote-dark">
+          <svg width="40" height="31" viewBox="0 0 44 34" fill="#7FF0E6" aria-hidden="true"><path d="M0 34V20C0 8 7 1 18 0v6c-6 1.5-9 5.5-9 12h9v16zm26 0V20C26 8 33 1 44 0v6c-6 1.5-9 5.5-9 12h9v16z"/></svg>
+          <blockquote>"It has not only helped me improve my mobility but has also improved my focus, my strength and my overall wellness."</blockquote>
+          <figcaption><span class="stars">★★★★★</span> <strong>Reet</strong> · Google review</figcaption>
+        </figure>
+      </div>
+      <div class="rev-grid">
+        <div class="phones">
+          <div class="phone" data-review>
+            <div class="frame"><video src="videos/review-1.mp4" poster="images/review-1-poster.jpg" preload="none" playsinline></video></div>
+            <button type="button" aria-label="Play student video review 1 (0:25)"><span class="play"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i>Watch · 0:25</span></button>
+          </div>
+          <div class="phone" data-review>
+            <div class="frame"><video src="videos/review-2.mp4" poster="images/review-2-poster.jpg" preload="none" playsinline></video></div>
+            <button type="button" aria-label="Play student video review 2 (0:32)"><span class="play"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i>Watch · 0:32</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rev-cards">
+      <figure class="rev-card">
+        <blockquote>"They are very welcoming and offer lots of options, techniques and adjustments to help along the way, accommodating injuries as well. There is no pressure to conform to any level of fitness, flexibility or attire."</blockquote>
+        <figcaption><span class="stars">★★★★★</span> <strong>Madhavi S.</strong> · Google review</figcaption>
+      </figure>
+      <figure class="rev-card">
+        <blockquote>"The most significant change I've noticed is the quality of my sleep. Thanks to Pramod sir's classes, I can fall asleep easily and wake up feeling energised."</blockquote>
+        <figcaption><span class="stars">★★★★★</span> <strong>Ambika G.</strong> · Google review</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Location -->
+<section class="sec loc">
+  <div class="wrap loc-grid">
+      <h2 class="h2">Find us in <em>Rouse Hill</em></h2>
+      <div class="info">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><strong>Unit 3/2 Money Close, Rouse Hill NSW 2155</strong></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M10 17V7h3.5a3 3 0 0 1 0 6H10"/></svg><span><strong>Parking:</strong> on-site and off-street</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Class times:</strong> 6:30pm onwards</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><strong>Holiday closure:</strong> <span class="tbc">[dates to confirm]</span></span></div>
+      </div>
+    <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3320.4292898536664!2d150.92127088819706!3d-33.67194674004107!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b129fbeebc776b5%3A0x4af134f24284f51!2sYoga%20Tribe%20Holistic%20Services%20%7C%20Best%20Yoga%20Studio%20in%20Kellyville%20%26%20Box%20Hill!5e0!3m2!1sen!2slk!4v1795072610335!5m2!1sen!2slk" title="Map: Yoga Tribe studio, Unit 3/2 Money Close, Rouse Hill" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  </div>
+</section>
+
+<!-- 11. FAQ -->
+<section class="sec">
+  <div class="wrap faq-wrap">
+    <div><h2 class="h2">FAQ</h2></div>
+    <div class="faq-list">
+      <details open><summary><span>When can I start?</span><i aria-hidden="true"></i></summary><p>Whenever suits you. Buy now and start any time before <span class="tbc">[last start date]</span>.</p></details>
+      <details><summary><span>Is the studio open over the holidays?</span><i aria-hidden="true"></i></summary><p><span class="tbc">[Closure dates to confirm]</span></p></details>
+      <details><summary><span>Can I buy it as a gift?</span><i aria-hidden="true"></i></summary><p>Yes. <span class="tbc">[How gifting works to confirm]</span></p></details>
+      <details><summary><span>I'm not flexible. Is this for me?</span><i aria-hidden="true"></i></summary><p>Yes. That's exactly who it's for. Every class can be adjusted to suit you.</p></details>
+      <details><summary><span>Do I need experience with Reformer?</span><i aria-hidden="true"></i></summary><p>No. Your 1:1 check gets you set up before your first class.</p></details>
+      <details><summary><span>What happens after 4 weeks?</span><i aria-hidden="true"></i></summary><p>You can lock in a member price. No pressure to continue.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12. Final CTA (anchor: claim) -->
+<section id="claim" class="teal final">
+  <div class="arch-line a1" aria-hidden="true"></div>
+  <div class="arch-line a2" aria-hidden="true"></div>
+  <img class="sparkle twinkle" src="images/sparkle.svg" alt="" style="left: 14%; top: 120px; width: 22px">
+  <img class="sparkle twinkle late" src="images/sparkle.svg" alt="" style="right: 15%; top: 200px; width: 16px">
+  <div class="wrap inner">
+    <img class="bow" src="images/bow.svg" alt="">
+    <h2 class="h2">Give yourself a <em>better start</em> to the year.</h2>
+    <div class="facts"><span>4 weeks.</span><span>$250.</span><span class="hl">Only 15 spots.</span></div>
+    <a class="btn btn-ink" href="#claim">Claim my spot <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="ends">Offer ends <span class="tbc">[date]</span>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="images/yoga-tribe-logo-white.png" alt="Yoga Tribe Holistic Services">
+    <span>Unit 3/2 Money Close, Rouse Hill NSW 2155</span>
+    <span>© 2026 Yoga Tribe Holistic Services</span>
+  </div>
+</footer>
+
+<!-- Mobile sticky bar -->
+<div class="sticky">
+  <div><div class="k">CHRISTMAS + NEW YEAR</div><div class="p">$250 <small>· only 15 spots</small></div></div>
+  <a class="btn btn-teal" href="#claim">Claim my spot</a>
+</div>
+
+<script>
+document.querySelectorAll('[data-review]').forEach(function(w){var v=w.querySelector('video'),b=w.querySelector('button');b.addEventListener('click',function(){v.controls=true;v.play();b.remove()});v.addEventListener('play',function(){document.querySelectorAll('[data-review] video').forEach(function(o){if(o!==v)o.pause()})})});
+</script>
+</body>
+</html>

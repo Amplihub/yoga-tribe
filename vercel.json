@@ -36,6 +36,16 @@
       "source": "/v6/:path*",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/christmas",
+      "destination": "/christmas/festive.html",
+      "permanent": false
+    },
+    {
+      "source": "/christmas/",
+      "destination": "/christmas/festive.html",
+      "permanent": false
     }
   ]
 }
